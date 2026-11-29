@@ -67,9 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [伤寒门四十三则：辨邪之来路去路，不泥传经日数](https://acuherb.xyz/posts/001-shanghanmen/) · YYYY-30-DD
+<!-- BLOG-POST-LIST:START -->- 📝 [中寒门七则](https://acuherb.xyz/posts/002-zhonghanmen/) · YYYY-00-DD
+- 📝 [伤寒门四十三则](https://acuherb.xyz/posts/001-shanghanmen/) · YYYY-30-DD
 - 📝 [阴阳相合：男女结合背后的经络气血运行图](https://acuherb.xyz/posts/yihua-13-yinyangxianghe/) · YYYY-20-DD
 - 📝 [学习导读](https://acuherb.xyz/posts/study-guide/) · YYYY-15-DD
 - 📝 [跋](https://acuherb.xyz/posts/7-1-ba/) · YYYY-11-DD
-- 📝 [痈疽并无名疮毒](https://acuherb.xyz/posts/6-22-yongdoubingwumingchuangdu/) · YYYY-51-DD
 <!-- BLOG-POST-LIST:END -->
