@@ -67,9 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [中风门二十五则](https://acuherb.xyz/posts/003-zhongfengmen/) · YYYY-00-DD
+<!-- BLOG-POST-LIST:START -->- 📝 [心痛门六则](https://acuherb.xyz/posts/005-xintongmen/) · YYYY-00-DD
+- 📝 [痹证门十一则](https://acuherb.xyz/posts/004-bizhengmen/) · YYYY-00-DD
+- 📝 [中风门二十五则](https://acuherb.xyz/posts/003-zhongfengmen/) · YYYY-00-DD
 - 📝 [中寒门七则](https://acuherb.xyz/posts/002-zhonghanmen/) · YYYY-00-DD
 - 📝 [伤寒门四十三则](https://acuherb.xyz/posts/001-shanghanmen/) · YYYY-30-DD
-- 📝 [阴阳相合：男女结合背后的经络气血运行图](https://acuherb.xyz/posts/yihua-13-yinyangxianghe/) · YYYY-20-DD
-- 📝 [学习导读](https://acuherb.xyz/posts/study-guide/) · YYYY-15-DD
 <!-- BLOG-POST-LIST:END -->
