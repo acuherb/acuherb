@@ -67,9 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [心痛门六则](https://acuherb.xyz/posts/005-xintongmen/) · YYYY-00-DD
+<!-- BLOG-POST-LIST:START -->- 📝 [头痛门六则](https://acuherb.xyz/posts/007-toutongmen/) · YYYY-00-DD
+- 📝 [胁痛门五则](https://acuherb.xyz/posts/006-xietongmen/) · YYYY-00-DD
+- 📝 [心痛门六则](https://acuherb.xyz/posts/005-xintongmen/) · YYYY-00-DD
 - 📝 [痹证门十一则](https://acuherb.xyz/posts/004-bizhengmen/) · YYYY-00-DD
 - 📝 [中风门二十五则](https://acuherb.xyz/posts/003-zhongfengmen/) · YYYY-00-DD
-- 📝 [中寒门七则](https://acuherb.xyz/posts/002-zhonghanmen/) · YYYY-00-DD
-- 📝 [伤寒门四十三则](https://acuherb.xyz/posts/001-shanghanmen/) · YYYY-30-DD
 <!-- BLOG-POST-LIST:END -->
