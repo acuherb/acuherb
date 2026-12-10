@@ -67,9 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [咽喉痛门七则](https://acuherb.xyz/posts/010-yanhoutongmen/) · YYYY-00-DD
+<!-- BLOG-POST-LIST:START -->- 📝 [牙齿痛门六则](https://acuherb.xyz/posts/011-yachitongmen/) · YYYY-00-DD
+- 📝 [咽喉痛门七则](https://acuherb.xyz/posts/010-yanhoutongmen/) · YYYY-00-DD
 - 📝 [腰痛门六则](https://acuherb.xyz/posts/009-yaotongmen/) · YYYY-00-DD
 - 📝 [腹痛门六则](https://acuherb.xyz/posts/008-futongmen/) · YYYY-00-DD
 - 📝 [头痛门六则](https://acuherb.xyz/posts/007-toutongmen/) · YYYY-00-DD
-- 📝 [胁痛门五则](https://acuherb.xyz/posts/006-xietongmen/) · YYYY-00-DD
 <!-- BLOG-POST-LIST:END -->
