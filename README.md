@@ -67,10 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->
-- 📝 [鼻渊门三则](https://acuherb.xyz/posts/013-biyuanmen/) · YYYY-00-DD
-- 📝 [口舌门二则](https://acuherb.xyz/posts/012-koushemen/) · YYYY-00-DD
-- 📝 [牙齿痛门六则](https://acuherb.xyz/posts/011-yachitongmen/) · YYYY-00-DD
-- 📝 [咽喉痛门七则](https://acuherb.xyz/posts/010-yanhoutongmen/) · YYYY-00-DD
-- 📝 [腰痛门六则](https://acuherb.xyz/posts/009-yaotongmen/) · YYYY-00-DD
+<!-- BLOG-POST-LIST:START -->- 📝 [鼻渊门三则](https://acuherb.xyz/posts/013-biyuanmen/) · 2026-12-11
+- 📝 [口舌门二则](https://acuherb.xyz/posts/012-koushemen/) · 2026-12-10
+- 📝 [牙齿痛门六则](https://acuherb.xyz/posts/011-yachitongmen/) · 2026-12-09
+- 📝 [咽喉痛门七则](https://acuherb.xyz/posts/010-yanhoutongmen/) · 2026-12-08
+- 📝 [腰痛门六则](https://acuherb.xyz/posts/009-yaotongmen/) · 2026-12-07
 <!-- BLOG-POST-LIST:END -->
