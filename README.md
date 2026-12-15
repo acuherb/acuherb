@@ -67,9 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [目痛门十四则](https://acuherb.xyz/posts/015-mutongmen/) · 2026-12-13
+<!-- BLOG-POST-LIST:START -->- 📝 [遍身骨痛门四则](https://acuherb.xyz/posts/017-bianshengutongmen/) · 2026-12-15
+- 📝 [血症门二十一则](https://acuherb.xyz/posts/016-xuezhengmen/) · 2026-12-14
+- 📝 [目痛门十四则](https://acuherb.xyz/posts/015-mutongmen/) · 2026-12-13
 - 📝 [耳痛门附耳聋七则](https://acuherb.xyz/posts/014-ertongmen/) · 2026-12-12
 - 📝 [鼻渊门三则](https://acuherb.xyz/posts/013-biyuanmen/) · 2026-12-11
-- 📝 [口舌门二则](https://acuherb.xyz/posts/012-koushemen/) · 2026-12-10
-- 📝 [牙齿痛门六则](https://acuherb.xyz/posts/011-yachitongmen/) · 2026-12-09
 <!-- BLOG-POST-LIST:END -->
