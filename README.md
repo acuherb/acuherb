@@ -67,7 +67,8 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [喘门四则](https://acuherb.xyz/posts/020-chuanmen/) · 2026-12-18
+<!-- BLOG-POST-LIST:START -->
+- 📝 [喘门四则](https://acuherb.xyz/posts/020-chuanmen/) · 2026-12-18
 - 📝 [咳嗽门八则](https://acuherb.xyz/posts/019-kesoumen/) · 2026-12-17
 - 📝 [五郁门六则](https://acuherb.xyz/posts/018-wuyumen/) · 2026-12-16
 - 📝 [遍身骨痛门四则](https://acuherb.xyz/posts/017-bianshengutongmen/) · 2026-12-15
