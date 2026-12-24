@@ -67,9 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [虚烦门二则](https://acuherb.xyz/posts/023-xufanmen/) · 2026-12-21
+<!-- BLOG-POST-LIST:START -->- 📝 [癫痫门六则](https://acuherb.xyz/posts/026-dianxianmen/) · 2026-12-24
+- 📝 [健忘门四则](https://acuherb.xyz/posts/025-jianwangmen/) · 2026-12-23
+- 📝 [不寐门五则](https://acuherb.xyz/posts/024-bumeimen/) · 2026-12-22
+- 📝 [虚烦门二则](https://acuherb.xyz/posts/023-xufanmen/) · 2026-12-21
 - 📝 [惊悸门二则](https://acuherb.xyz/posts/022-jingjimen/) · 2026-12-20
-- 📝 [怔忡门三则](https://acuherb.xyz/posts/021-zhengchongmen/) · 2026-12-19
-- 📝 [喘门四则](https://acuherb.xyz/posts/020-chuanmen/) · 2026-12-18
-- 📝 [咳嗽门八则](https://acuherb.xyz/posts/019-kesoumen/) · 2026-12-17
 <!-- BLOG-POST-LIST:END -->
