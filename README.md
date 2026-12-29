@@ -67,9 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [关格门五则](https://acuherb.xyz/posts/030-guangemen/) · 2026-12-28
+<!-- BLOG-POST-LIST:START -->- 📝 [中满门四则](https://acuherb.xyz/posts/031-zhongmanmen/) · 2026-12-29
+- 📝 [关格门五则](https://acuherb.xyz/posts/030-guangemen/) · 2026-12-28
 - 📝 [呃逆门五则](https://acuherb.xyz/posts/029-enimen/) · 2026-12-27
 - 📝 [呆病门六则](https://acuherb.xyz/posts/028-daibingmen/) · 2026-12-26
 - 📝 [狂病门六则](https://acuherb.xyz/posts/027-kuangbingmen/) · 2026-12-25
-- 📝 [癫痫门六则](https://acuherb.xyz/posts/026-dianxianmen/) · 2026-12-24
 <!-- BLOG-POST-LIST:END -->
