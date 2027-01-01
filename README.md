@@ -67,9 +67,9 @@
 ---
 
 ## 🆕 最新文章
-<!-- BLOG-POST-LIST:START -->- 📝 [臌胀门七则](https://acuherb.xyz/posts/033-guzhangmen/) · 2026-12-31
+<!-- BLOG-POST-LIST:START -->- 📝 [厥症门七则](https://acuherb.xyz/posts/034-juezhengmen/) · 2027-01-01
+- 📝 [臌胀门七则](https://acuherb.xyz/posts/033-guzhangmen/) · 2026-12-31
 - 📝 [翻胃门五则](https://acuherb.xyz/posts/032-fanweimen/) · 2026-12-30
 - 📝 [中满门四则](https://acuherb.xyz/posts/031-zhongmanmen/) · 2026-12-29
 - 📝 [关格门五则](https://acuherb.xyz/posts/030-guangemen/) · 2026-12-28
-- 📝 [呃逆门五则](https://acuherb.xyz/posts/029-enimen/) · 2026-12-27
 <!-- BLOG-POST-LIST:END -->
